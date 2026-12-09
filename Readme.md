@@ -2,7 +2,6 @@
 
 * Студент: [Анна Могилевская](https://up.htmlacademy.ru/javascript-individual/3/user/2711485).
 * Наставник: [Сергей Остаповец](https://htmlacademy.ru/profile/seraphim).
-
 ---
 
 _Не удаляйте и не изменяйте самовольно файлы и папки:_
